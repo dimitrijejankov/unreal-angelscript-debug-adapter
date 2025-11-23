@@ -1,0 +1,41 @@
+{
+  "name": "unreal-angelscript-debug-adapter",
+  "version": "0.1.0",
+  "description": "Debug Adapter Protocol (DAP) server for Unreal Engine AngelScript",
+  "main": "out/src/debugAdapter.js",
+  "scripts": {
+    "prepare": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "prepublishOnly": "npm run compile",
+    "test": "tsc -p . && node out/src/test.js"
+  },
+  "keywords": [
+    "unreal-engine",
+    "angelscript",
+    "debug",
+    "debug-adapter"
+  ],
+  "author": "Unreal AngelScript Team",
+  "license": "MIT",
+  "dependencies": {
+    "vscode-debugadapter": "^1.51.0",
+    "vscode-debugprotocol": "^1.51.0",
+    "await-notify": "^1.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^16.11.7",
+    "typescript": "^4.5.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/unreal-angelscript-debug-adapter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/unreal-angelscript-debug-adapter/issues"
+  },
+  "homepage": "https://github.com/your-username/unreal-angelscript-debug-adapter#readme"
+}
